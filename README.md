@@ -214,7 +214,7 @@ Consulta la [guía oficial de despliegue](https://docs.streamlit.io/deploy/strea
 
 Created collaboratively by Génesis Vázquez, Misael Pedraza, Baruch Aviles, Julián Stanis and Alfredo Arriaga Morales.
 
-**Misael Pedraza — Recommendation system:** Developed and optimized the SVD-based recommendation approach, combining purchase history with segment-level product popularity. Evaluated model performance and compared configurations to improve recommendation quality.
+**Misael Pedraza — Project Manager & Recommendation System Developer:** Led project planning, coordination, and progress tracking, ensuring alignment between technical development and business objectives. Developed and optimized the SVD-based recommendation system, combining purchase history with segment-level product popularity. Evaluated model performance and compared configurations to improve recommendation quality.
 
 See [team contributions](EQUIPO.md) for the full division of work.
 
