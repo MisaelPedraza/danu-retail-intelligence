@@ -130,6 +130,10 @@ Translate machine learning insights into segment-specific marketing campaigns, c
 
 ```text
 ├── app.py                          # Streamlit dashboard
+├── assets/                         # Dashboard screenshots
+│   ├── sales-dashboard.webp
+│   ├── recommendations-dashboard.webp
+│   └── campaigns-dashboard.webp
 ├── data/                           # Dashboard input files
 ├── notebooks/
 │   └── exploracion_y_preparacion/   # Data cleaning, transformation and EDA
